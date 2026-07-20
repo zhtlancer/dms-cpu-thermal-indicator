@@ -3,6 +3,8 @@
 A DankBar widget plugin that displays CPU temperature and fan speed from Linux
 hwmon files.
 
+![Screenshot](screenshot.png)
+
 Clicking the widget opens a detail view with every readable temperature sensor
 found under `/sys/class/hwmon` and separate RPM rows for each fan on the selected
 hwmon device.
