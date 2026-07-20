@@ -1,0 +1,13 @@
+{
+    "id": "cpuThermalIndicator",
+    "name": "CPU Thermal Indicator",
+    "description": "CPU temperature and fan speed monitor for DankBar using Linux hwmon",
+    "version": "1.0.0",
+    "author": "lancerx",
+    "icon": "device_thermostat",
+    "type": "widget",
+    "component": "./CpuThermalIndicator.qml",
+    "settings": "./CpuThermalIndicatorSettings.qml",
+    "permissions": ["settings_read", "settings_write", "process"],
+    "requires_dms": ">=1.4.6"
+}
