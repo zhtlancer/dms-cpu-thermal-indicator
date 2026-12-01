@@ -6,6 +6,7 @@ import qs.Common
 import qs.Services
 import qs.Widgets
 import qs.Modules.Plugins
+import qs.DCommon.Widgets
 
 PluginComponent {
     id: root
@@ -263,7 +264,7 @@ PluginComponent {
                 spacing: 2
                 anchors.verticalCenter: parent.verticalCenter
 
-                DankIcon {
+                DIcon {
                     name: "device_thermostat"
                     size: Theme.barIconSize(root.barThickness, undefined, root.barConfig?.maximizeWidgetIcons, root.barConfig?.iconScale)
                     color: root.tempIconColor(root.cpuTempC)
@@ -283,7 +284,7 @@ PluginComponent {
                 spacing: 2
                 anchors.verticalCenter: parent.verticalCenter
 
-                DankIcon {
+                DIcon {
                     name: "toys_fan"
                     size: root.iconSize
                     color: root.fanRpm >= 0 ? Theme.info : Theme.surfaceVariantText
@@ -310,7 +311,7 @@ PluginComponent {
                 spacing: 1
                 anchors.horizontalCenter: parent.horizontalCenter
 
-                DankIcon {
+                DIcon {
                     name: "device_thermostat"
                     size: Theme.barIconSize(root.barThickness, undefined, root.barConfig?.maximizeWidgetIcons, root.barConfig?.iconScale)
                     color: root.tempIconColor(root.cpuTempC)
@@ -330,7 +331,7 @@ PluginComponent {
                 spacing: 1
                 anchors.horizontalCenter: parent.horizontalCenter
 
-                DankIcon {
+                DIcon {
                     name: "toys_fan"
                     size: root.iconSize
                     color: root.fanRpm >= 0 ? Theme.info : Theme.surfaceVariantText
@@ -376,7 +377,7 @@ PluginComponent {
                         anchors.margins: Theme.spacingM
                         spacing: Theme.spacingS
 
-                        DankIcon {
+                        DIcon {
                             name: "error"
                             size: 24
                             color: Theme.error
@@ -408,7 +409,7 @@ PluginComponent {
                             anchors.centerIn: parent
                             spacing: 3
 
-                            DankIcon {
+                            DIcon {
                                 name: "device_thermostat"
                                 size: 26
                                 color: root.tempIconColor(root.cpuTempC)
@@ -442,7 +443,7 @@ PluginComponent {
                             anchors.centerIn: parent
                             spacing: 3
 
-                            DankIcon {
+                            DIcon {
                                 name: "toys_fan"
                                 size: 26
                                 color: root.fanRpm >= 0 ? Theme.info : Theme.surfaceVariantText
@@ -486,7 +487,7 @@ PluginComponent {
                             width: parent.width
                             spacing: Theme.spacingS
 
-                            DankIcon {
+                            DIcon {
                                 name: "device_thermostat"
                                 size: 20
                                 color: root.tempIconColor(root.cpuTempC)
@@ -538,7 +539,7 @@ PluginComponent {
                                     }
                                 }
 
-                                DankIcon {
+                                DIcon {
                                     id: tempValueIcon
                                     name: "device_thermostat"
                                     size: 20
@@ -579,7 +580,7 @@ PluginComponent {
                             width: parent.width
                             spacing: Theme.spacingS
 
-                            DankIcon {
+                            DIcon {
                                 name: "toys_fan"
                                 size: 20
                                 color: Theme.info
